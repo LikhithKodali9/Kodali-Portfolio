@@ -7,7 +7,7 @@ This is a GitHub Pages-ready personal portfolio website for **Venkata Likhith Ko
 After publishing with GitHub Pages, your portfolio will be available at a URL similar to:
 
 ```text
-https://your-github-username.github.io/your-repository-name/
+https://likhithkodali9.github.io/Kodali-Portfolio/
 ```
 
 ## About
